@@ -17,3 +17,6 @@ ffmpeg.log
 Thumbs.db
 .vscode/
 .idea/
+
+# ...but keep the demo video in assets/
+!assets/*.mp4
