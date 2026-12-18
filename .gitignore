@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tracking models are downloaded on first run
+lyra_models/
+
+# Recordings and temp output
+*.mp4
+*.wav
+ffmpeg.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

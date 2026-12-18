@@ -1,0 +1,12 @@
+# Lyra — packages needed by lyra.py
+# Install with: python -m pip install -r requirements.txt
+#
+# Tested on Python 3.13 (Windows 11) with:
+#   mediapipe 1.2.3, opencv-contrib-python 5.1.0.95, numpy 2.5.5,
+#   pygame-ce 2.5.8, imageio-ffmpeg 0.8.1
+#
+mediapipe>=0.10.14              # hand + face tracking
+opencv-contrib-python           # camera capture and drawing (also pulled in by mediapipe)
+numpy                           # sound synthesis and image maths
+pygame-ce>=2.4                  # window, fonts, low-latency audio
+imageio-ffmpeg                  # bundled ffmpeg: H.264 + AAC recordings (MP4)
